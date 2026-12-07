@@ -7,8 +7,8 @@ const CONFIG = {
   // Категории: name — название, extra — доплата в ⭐ (0 = без доплаты)
   CATEGORIES: [
     { name: "🛍 Магазин / Продажи", extra: 0 },
-    { name: "🤖 ИИ-бот", extra: 200 },
-    { name: "📢 Автопостинг / Каналы", extra: 0 },
+    { name: "🤖 Казино", extra: 0 },
+    { name: "📢 Скам бот", extra: 0 },
     { name: "🎮 Игры / Развлечения", extra: 100 },
     { name: "💬 Поддержка / FAQ", extra: 0 },
     { name: "🆘️ Фейк офферы", extra: 0 },
