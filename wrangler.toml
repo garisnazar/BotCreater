@@ -1,0 +1,10 @@
+name = "botcreaterapp"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "d7d8156c7dd24e8a95916656d4321912"   # wrangler kv namespace create DB
+
+[vars]
+ADMIN_ID = "5151757168"
